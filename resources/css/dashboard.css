@@ -1,0 +1,115 @@
+:root {
+    --bg: #f5f6fa;
+    --surface: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --katalog: #2563eb;
+    --anggota: #059669;
+    --penerbit: #d97706;
+    --fasilitas: #7c3aed;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #111827;
+        --surface: #1f2937;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #374151;
+    }
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 { margin: 0; font-size: 1.1rem; }
+
+header .user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: .9rem;
+    color: var(--muted);
+}
+
+header button {
+    background: none;
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+main { max-width: 960px; margin: 0 auto; padding: 32px 24px; }
+main h2 { margin: 0 0 4px; font-size: 1.5rem; }
+main p.sub { margin: 0 0 28px; color: var(--muted); }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    display: block;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--accent);
+    border-radius: 8px;
+    padding: 20px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.card:hover { 
+    border-color: var(--accent); 
+}
+.card:focus-visible { 
+    outline: 3px solid var(--accent); 
+    outline-offset: 2px; 
+}
+
+.card h3 {
+     margin: 0 0 8px; font-size: 1.05rem; 
+     color: var(--accent); 
+}
+
+.card p { 
+    margin: 0; 
+    font-size: .9rem; 
+    color: var(--muted); 
+    line-height: 1.45; 
+}
+
+.katalog   { 
+    --accent: var(--katalog); 
+}
+
+.anggota   { 
+    --accent: var(--anggota); 
+}
+
+.penerbit  { 
+    --accent: var(--penerbit); 
+}
+
+.fasilitas { 
+    --accent: var(--fasilitas); 
+}

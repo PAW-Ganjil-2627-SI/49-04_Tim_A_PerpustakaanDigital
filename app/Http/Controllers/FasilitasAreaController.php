@@ -10,7 +10,7 @@ class FasilitasAreaController extends Controller
     public function index()
     {
         $rows = FasilitasArea::latest()->get();
-        return view('fasilitas.index', compact('rows'));
+        return view('perpusDigital.FasilitasArea.index', compact('rows'));
     }
 
     public function store(Request $request)
@@ -33,7 +33,7 @@ class FasilitasAreaController extends Controller
 
     public function edit(FasilitasArea $fasilita)
     {
-        return view('fasilitas.edit', ['row' => $fasilita]);
+        return view('perpusDigital.FasilitasArea.edit', ['row' => $fasilita]);
     }
 
     public function update(Request $request, FasilitasArea $fasilita)

@@ -1,0 +1,141 @@
+:root {
+    --moss: #365004;      /* Dark Moss Green */
+    --apple: #8DA432;     /* Apple Green */
+    --flax: #EDE383;      /* Flax */
+    --gold: #925E06;      /* Golden Brown */
+    --bistre: #351903;    /* Bistre */
+
+    --bg: #F6F2D4;        /* flax versi pucat untuk latar */
+    --card: #FDFBEF;
+    --line: #DDD39A;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--bistre);
+}
+
+/* ===== Header ===== */
+header {
+    background: var(--moss);
+    color: var(--flax);
+    border-bottom: 4px solid var(--apple);
+    padding: 22px 56px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+header h1 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.7rem;
+    font-weight: 600;
+    letter-spacing: .3px;
+}
+
+header .user {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: .95rem;
+}
+
+header .user a {
+    color: var(--flax);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+header button {
+    background: var(--flax);
+    color: var(--bistre);
+    border: none;
+    padding: 9px 20px;
+    border-radius: 6px;
+    font-size: .95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+header button:hover { background: #F6EFA6; }
+header button:focus-visible,
+header .user a:focus-visible { outline: 3px solid var(--apple); outline-offset: 2px; }
+
+/* ===== Konten ===== */
+main {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 48px 28px 64px;
+}
+
+main h2 {
+    margin: 0 0 6px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--bistre);
+}
+
+main p.sub {
+    margin: 0 0 32px;
+    color: var(--gold);
+    font-size: 1rem;
+}
+
+/* ===== Kartu modul ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 7px solid var(--accent);
+    border-radius: 10px;
+    padding: 26px 24px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.card:hover {
+    background: #FFFFFF;
+    box-shadow: 0 8px 20px rgba(53, 25, 3, .12);
+}
+
+.card:focus-visible { outline: 3px solid var(--moss); outline-offset: 3px; }
+
+.card h3 {
+    margin: 0 0 10px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--bistre);
+}
+
+.card p {
+    margin: 0;
+    font-size: .95rem;
+    line-height: 1.55;
+    color: var(--gold);
+}
+
+.katalog   { --accent: var(--moss); }
+.anggota   { --accent: var(--apple); }
+.penerbit  { --accent: var(--gold); }
+.fasilitas { --accent: var(--bistre); }
+
+/* ===== HP ===== */
+@media (max-width: 600px) {
+    header { padding: 18px 20px; }
+    main { padding: 32px 20px 48px; }
+}
