@@ -7,7 +7,9 @@
     --bistre: #351903;
 }
 
-* { box-sizing: border-box; }
+* { 
+    box-sizing: border-box; 
+}
 
 body.form-page {
     margin: 0;
@@ -22,8 +24,17 @@ body.form-page {
     color: var(--flax);
     padding: 20px 40px;
 }
-.form-header h1 { margin: 0; font-size: 24px; letter-spacing: .5px; }
-.form-header p  { margin: 4px 0 0; font-size: 14px; color: var(--apple); }
+.form-header h1 { 
+    margin: 0; 
+    font-size: 24px; 
+    letter-spacing: .5px; 
+}
+
+.form-header p  { 
+    margin: 4px 0 0; 
+    font-size: 14px; 
+    color: var(--apple); 
+}
 
 .form-card {
     max-width: 640px;
@@ -34,7 +45,11 @@ body.form-page {
     border-top: 6px solid var(--apple);
     box-shadow: 0 10px 30px rgba(53, 25, 3, .10);
 }
-.form-card h2 { margin: 0 0 24px; font-size: 22px; color: var(--moss); }
+.form-card h2 { 
+    margin: 0 0 24px; 
+    font-size: 22px; 
+    color: var(--moss); 
+}
 
 .alert-err {
     background: #fbe9e4;
@@ -45,15 +60,24 @@ body.form-page {
     margin-bottom: 20px;
     font-size: 14px;
 }
-.alert-err ul { margin: 0; padding-left: 18px; }
+.alert-err ul { 
+    margin: 0; 
+    padding-left: 18px; 
+}
 
 .form-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 18px 20px;
 }
-.form-group { display: flex; flex-direction: column; }
-.form-group.full { grid-column: 1 / -1; }
+.form-group { 
+    display: flex; 
+    flex-direction: column; 
+}
+
+.form-group.full { 
+    grid-column: 1 / -1; 
+}
 
 .form-group label {
     font-size: 13px;
@@ -96,12 +120,32 @@ body.form-page {
     cursor: pointer;
     transition: .2s;
 }
-.btn-save:hover { background: var(--apple); color: var(--moss); }
-.btn-cancel { color: var(--gold); text-decoration: none; font-weight: 600; }
-.btn-cancel:hover { text-decoration: underline; }
+.btn-save:hover { 
+    background: var(--apple); 
+    color: var(--moss); 
+}
+
+.btn-cancel { 
+    color: var(--gold); 
+    text-decoration: none; 
+    font-weight: 600; 
+}
+
+.btn-cancel:hover { 
+    text-decoration: underline; 
+}
 
 @media (max-width: 600px) {
-    .form-grid { grid-template-columns: 1fr; }
-    .form-card { margin: 20px 16px; padding: 24px; }
-    .form-header { padding: 16px 20px; }
+    .form-grid { 
+        grid-template-columns: 1fr; 
+    }
+
+    .form-card { 
+        margin: 20px 16px; 
+        padding: 24px; 
+    }
+
+    .form-header { 
+        padding: 16px 20px; 
+    }
 }
