@@ -87,11 +87,19 @@ h2 {
     margin-bottom: 24px;
 }
 
-.galat ul { margin: 0; padding-left: 18px; }
+.galat ul { 
+    margin: 0; 
+    padding-left: 18px; 
+}
 
-.tabel-wrap { overflow-x: auto; }
+.tabel-wrap { 
+    overflow-x: auto; 
+}
 
-table { width: 100%; border-collapse: collapse; }
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+}
 
 thead th {
     background: var(--moss);
@@ -102,8 +110,13 @@ thead th {
     white-space: nowrap;
 }
 
-thead th:first-child { border-top-left-radius: 8px; }
-thead th:last-child { border-top-right-radius: 8px; }
+thead th:first-child { 
+    border-top-left-radius: 8px; 
+}
+
+thead th:last-child { 
+    border-top-right-radius: 8px; 
+}
 
 tbody td {
     padding: 14px 16px;
@@ -111,8 +124,14 @@ tbody td {
     vertical-align: middle;
 }
 
-tbody tr { cursor: pointer; transition: background .15s; }
-tbody tr:hover { background: #F3EFC4; }
+tbody tr { 
+    cursor: pointer; 
+    transition: background .15s; 
+}
+
+tbody tr:hover { 
+    background: #F3EFC4; 
+}
 
 tbody tr.dipilih {
     background: var(--pilih);
@@ -120,7 +139,11 @@ tbody tr.dipilih {
     position: relative;
 }
 
-.kosong { text-align: center; color: var(--gold); cursor: default; }
+.kosong { 
+    text-align: center; 
+    color: var(--gold); 
+    cursor: default; 
+}
 
 .badge {
     display: inline-block;
@@ -132,11 +155,24 @@ tbody tr.dipilih {
     color: var(--bistre);
 }
 
-.badge.tersedia { background: var(--apple); color: var(--bistre); }
-.badge.tidak-tersedia { background: var(--gold); color: #FFF; }
+.badge.tersedia { 
+    background: var(--apple); 
+    color: var(--bistre); 
+}
 
-.aksi { display: flex; gap: 8px; align-items: center; }
-.aksi form { margin: 0; }
+.badge.tidak-tersedia { 
+    background: var(--gold); 
+    color: #FFF; 
+}
+
+.aksi { 
+    display: flex; 
+    gap: 8px; align-items: center; 
+}
+
+.aksi form { 
+    margin: 0; 
+}
 
 .btn {
     display: inline-block;
@@ -150,22 +186,58 @@ tbody tr.dipilih {
     cursor: pointer;
 }
 
-.btn-utama { background: var(--moss); color: var(--flax); }
-.btn-utama:hover { background: #2A3F03; }
+.btn-utama { 
+    background: var(--moss); 
+    color: var(--flax); 
+}
 
-.btn-ubah { background: var(--flax); color: var(--bistre); }
-.btn-ubah:hover { background: #F6EFA6; }
+.btn-utama:hover { 
+    background: #2A3F03; 
+}
 
-.btn-hapus { background: var(--card); color: #A33B12; border-color: #A33B12; }
-.btn-hapus:hover { background: #A33B12; color: #FFF; }
+.btn-ubah { 
+    background: var(--flax); 
+    color: var(--bistre); 
+}
 
-.btn-terang { background: var(--flax); color: var(--bistre); }
-.btn-terang:hover { background: #F6EFA6; }
+.btn-ubah:hover { 
+    background: #F6EFA6;
+}
 
-.btn-batal { background: transparent; color: var(--bistre); border-color: var(--line); }
-.btn-batal:hover { background: var(--pilih); }
+.btn-hapus { 
+    background: var(--card); 
+    color: #A33B12; 
+    border-color: #A33B12; 
+}
 
-.btn:focus-visible { outline: 3px solid var(--apple); outline-offset: 2px; }
+.btn-hapus:hover { 
+    background: #A33B12; 
+    color: #FFF; 
+}
+
+.btn-terang { 
+    background: var(--flax); 
+    color: var(--bistre); 
+}
+
+.btn-terang:hover { 
+    background: #F6EFA6; 
+}
+
+.btn-batal { 
+    background: transparent; 
+    color: var(--bistre); 
+    border-color: var(--line); 
+}
+
+.btn-batal:hover { 
+    background: var(--pilih); 
+}
+
+.btn:focus-visible { 
+    outline: 3px solid var(--apple); 
+    outline-offset: 2px; 
+}
 
 .form-grid {
     display: grid;
@@ -208,9 +280,16 @@ tbody tr.dipilih {
     box-shadow: 0 0 0 4px rgba(141, 164, 50, .45), 0 6px 14px rgba(53, 25, 3, .18);
 }
 
-.field .pesan { color: #A33B12; font-size: .85rem; margin-top: 4px; }
+.field .pesan { 
+    color: #A33B12; 
+    font-size: .85rem; 
+    margin-top: 4px; 
+}
 
-.form-aksi { display: flex; gap: 10px; }
+.form-aksi { 
+    display: flex; 
+    gap: 10px; 
+}
 
 @media (max-width: 700px) {
     header { padding: 18px 20px; }
