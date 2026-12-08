@@ -24,12 +24,12 @@ class BookController extends Controller
             ->paginate(10)
             ->withQueryString();
 
-        return view('books.index', compact('books', 'q'));
+        return view('perpusDigital.books.index', compact('books', 'q'));
     }
 
     public function create()
     {
-        return view('books.create', ['kategori' => self::KATEGORI]);
+        return view('perpusDigital.books.create', ['kategori' => self::KATEGORI]);
     }
 
     public function store(Request $request)
@@ -40,7 +40,7 @@ class BookController extends Controller
 
     public function edit(Book $book)
     {
-        return view('books.edit', ['book' => $book, 'kategori' => self::KATEGORI]);
+        return view('perpusDigital.books.edit', ['book' => $book, 'kategori' => self::KATEGORI]);
     }
 
     public function update(Request $request, Book $book)
