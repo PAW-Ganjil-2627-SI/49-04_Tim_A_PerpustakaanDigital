@@ -1,28 +1,20 @@
 <?php
 
-use App\Http\Controllers\AuthController;
 use App\Http\Controllers\BookController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', fn () => redirect()->route('books.index'));
+// Login/logout/dashboard sudah ada di routes/web.php, jadi tidak diulang di sini.
 
-// Auth (tamu)
-Route::middleware('guest')->group(function () {
-    Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
-    Route::post('/login', [AuthController::class, 'login']);
-    Route::get('/register', [AuthController::class, 'showRegister'])->name('register');
-    Route::post('/register', [AuthController::class, 'register']);
+Route::middleware(['auth', 'role:admin,pustakawan,anggota'])->group(function () {
+    // semua role boleh melihat daftar buku
+    Route::get('/katalog', [BookController::class, 'index'])->name('books.index');
 });
 
-Route::post('/logout', [AuthController::class, 'logout'])->middleware('auth')->name('logout');
-
-// Harus login
-Route::middleware('auth')->group(function () {
-    // admin & user boleh melihat daftar buku
-    Route::get('/books', [BookController::class, 'index'])->name('books.index');
-
-    // hanya admin boleh kelola (Role-Based Authorization)
-    Route::middleware('role:admin')->group(function () {
-        Route::resource('books', BookController::class)->except(['index', 'show']);
-    });
+// hanya admin boleh kelola (Role-Based Authorization)
+Route::middleware(['auth', 'role:admin'])->group(function () {
+    Route::get('/katalog/create', [BookController::class, 'create'])->name('books.create');
+    Route::post('/katalog', [BookController::class, 'store'])->name('books.store');
+    Route::get('/katalog/{book}/edit', [BookController::class, 'edit'])->name('books.edit');
+    Route::put('/katalog/{book}', [BookController::class, 'update'])->name('books.update');
+    Route::delete('/katalog/{book}', [BookController::class, 'destroy'])->name('books.destroy');
 });

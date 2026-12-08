@@ -1,0 +1,15 @@
+/* Tambahan khusus modul Katalog & Buku (melengkapi fasilitas.css) */
+.cari { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+.cari input {
+    flex: 1; min-width: 220px; padding: 11px 12px;
+    border: 2px solid var(--line); border-radius: 6px;
+    background: #FFF; color: var(--bistre); font-size: 1rem; font-family: inherit;
+}
+.cari input:focus { outline: none; border-color: var(--moss); box-shadow: 0 0 0 4px rgba(141,164,50,.45); }
+.bar-atas { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+.bar-atas h2 { margin: 0; }
+.halaman { display: flex; justify-content: space-between; align-items: center; margin-top: 18px; color: var(--gold); }
+.halaman .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+.form-buku { max-width: 760px; margin: 0 auto; }
+.form-buku .field { margin-bottom: 18px; }
+.form-buku .pesan { color: #A33B12; font-size: .85rem; margin-top: 4px; }

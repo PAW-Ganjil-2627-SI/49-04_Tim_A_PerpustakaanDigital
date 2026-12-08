@@ -10,7 +10,7 @@ Route::post('/login', [AuthController::class, 'login'])->middleware('guest');
 Route::post('/logout', [AuthController::class, 'logout'])->name('logout')->middleware('auth');
 
 Route::middleware(['auth', 'role:admin,pustakawan,anggota'])->group(function () {
-    Route::get('/dashboard', fn () => view('perpusDigital.Dashboard.index'))->name('dashboard');
+    Route::get('/dashboard', fn () => view('perpusDigital.dashboard.index'))->name('dashboard');
 });
 
 require __DIR__ . '/fasilitas.php';
