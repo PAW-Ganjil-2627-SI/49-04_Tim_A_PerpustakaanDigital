@@ -17,3 +17,7 @@ require __DIR__ . '/fasilitas.php';
 require __DIR__ . '/katalogBuku.php';
 require __DIR__ . '/anggotaKartu.php';
 require __DIR__ . '/penerbitSupplier.php';
+
+Route::get('/api/books', function () {
+    return \App\Models\Book::all();
+});
