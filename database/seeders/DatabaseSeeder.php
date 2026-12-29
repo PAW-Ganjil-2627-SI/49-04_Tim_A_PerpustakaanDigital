@@ -13,6 +13,7 @@ class DatabaseSeeder extends Seeder
             TipeKeanggotaanSeeder::class,
             FasilitasSeeder::class,
             PenerbitSupplierSeeder::class,
+            BookSeeder::class,
         ]);
     }
 }
