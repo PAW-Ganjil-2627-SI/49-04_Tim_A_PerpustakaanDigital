@@ -21,3 +21,7 @@ require __DIR__ . '/penerbitSupplier.php';
 Route::get('/api/fasilitas', function () {
     return \App\Models\FasilitasArea::all();
 });
+
+Route::get('/api/penerbit-supplier', function () {
+    return \App\Models\PenerbitSupplier::all();
+});
