@@ -8,7 +8,7 @@ use Illuminate\Validation\Rule;
 
 class BookController extends Controller
 {
-    public const KATEGORI = ['Teknologi', 'Novel', 'Sains', 'Sejarah', 'Bisnis'];
+    public const KATEGORI = ['Teknologi', 'Novel', 'Sains', 'Sejarah', 'Bisnis', 'Filsafat'];
 
     public function index(Request $request)
     {

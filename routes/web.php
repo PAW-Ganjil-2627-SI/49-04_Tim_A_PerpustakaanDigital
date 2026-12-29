@@ -24,4 +24,8 @@ Route::get('/api/fasilitas', function () {
 
 Route::get('/api/penerbit-supplier', function () {
     return \App\Models\PenerbitSupplier::all();
+}); 
+
+Route::get('/api/books', function () {
+    return \App\Models\Book::all();
 });
